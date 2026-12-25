@@ -13,6 +13,7 @@ return {
         { "<leader>du", function() require("dapui").toggle() end, desc = "DAP UI Toggle" },
         { "<leader>dt", function() require("dap").terminate() end, desc = "Terminate" },
         { "<leader>dC", function() require("dap").run_to_cursor() end, desc = "Run to Cursor" },
+        { "<leader>di", function() require("dap").step_into() end, desc = "Step Into" },
 
   -- { "<leader>dg", function() require("dap").goto_() end, desc = "Go to Line (No Execute)" },
   --   { "<leader>di", function() require("dap").step_into() end, desc = "Step Into" },
